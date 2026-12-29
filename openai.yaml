@@ -1,0 +1,14 @@
+interface:
+  display_name: Animate Blender Reels
+  short_description: Create cinematic 3D scenes and vertical Blender animations
+  default_prompt: Use $animate-blender-reels to build an editable 3D environment and
+    render a vertical camera move with cinematic lighting.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
